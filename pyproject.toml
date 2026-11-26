@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eg4-lifepower4-rs485"
+version = "0.1.0"
+description = "Read EG4 LifePower4 rack batteries over their RS485 comm chain (read only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+dependencies = ["pyserial"]
+keywords = ["eg4", "lifepower4", "bms", "rs485", "lifepo4", "battery", "solar"]
+
+[project.scripts]
+lifepower4 = "lifepower4:main"
+
+[tool.setuptools]
+py-modules = ["lifepower4", "ftdi_usbfs"]
